@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitudes | SendMe</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="app-body">
+
+<nav class="app-navbar">
+
+<a href="index.html" class="app-logo">
+<img src="../img/logo.svg">
+<span>SendMe</span>
+</a>
+
+<ul class="app-menu">
+<li><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Inicio</a></li>
+<li><a href="busqueda.html"><i data-lucide="search"></i> Buscar</a></li>
+<a href="agenda.html"><i data-lucide="calendar-days"></i> Mi Agenda</a>
+<li><a class="active" href="solicitudes.html"><i data-lucide="mail"></i> Solicitudes</a></li>
+</ul>
+
+<div class="app-actions">
+    <a href="chat.html" class="icon-link">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <a href="notificaciones.html" class="icon-link">
+        <i data-lucide="bell"></i>
+    </a>
+
+    <a href="perfil.html" class="profile-mini">
+        <span>N</span>
+    </a>
+</div>
+
+</nav>
+
+<main class="requests-page">
+
+<div class="requests-header">
+
+<h1>Mis Solicitudes</h1>
+
+<p>
+Gestiona las invitaciones y solicitudes recibidas.
+</p>
+
+</div>
+
+<div class="request-tabs">
+
+<button class="active">
+Pendientes
+<span>2</span>
+</button>
+
+<button>
+Aceptadas
+<span>1</span>
+</button>
+
+<button>
+Rechazadas
+<span>1</span>
+</button>
+
+</div>
+
+<div class="requests-grid">
+
+<div class="request-card">
+
+<div class="request-top">
+
+<div class="request-user">
+
+<div class="avatar small">IB</div>
+
+<div>
+<h3>Iglesia Betesda</h3>
+<p>Servicio Dominical Especial</p>
+</div>
+
+</div>
+
+<span class="status pending">
+Pendiente
+</span>
+
+</div>
+
+<div class="request-details">
+
+<p>
+<i data-lucide="calendar"></i>
+domingo, 19 abril 2026
+</p>
+
+<p>
+<i data-lucide="clock"></i>
+10:00 AM
+</p>
+
+<p>
+<i data-lucide="map-pin"></i>
+Distrito Central
+</p>
+
+</div>
+
+<div class="request-message">
+
+Servicio especial de Pascua.
+Se requiere predicación de 45 minutos.
+</div>
+
+<div class="request-actions">
+
+<button class="accept-btn">
+<i data-lucide="check-circle"></i>
+Aceptar
+</button>
+
+<button class="reject-btn">
+<i data-lucide="x-circle"></i>
+Rechazar
+</button>
+
+</div>
+
+</div>
+
+<div class="request-card">
+
+<div class="request-top">
+
+<div class="request-user">
+
+<div class="avatar small">NV</div>
+
+<div>
+<h3>Iglesia Nueva Vida</h3>
+<p>Conferencia Juvenil</p>
+</div>
+
+</div>
+
+<span class="status pending">
+Pendiente
+</span>
+
+</div>
+
+<div class="request-details">
+
+<p>
+<i data-lucide="calendar"></i>
+viernes, 24 abril 2026
+</p>
+
+<p>
+<i data-lucide="clock"></i>
+6:00 PM
+</p>
+
+<p>
+<i data-lucide="map-pin"></i>
+Zona Norte
+</p>
+
+</div>
+
+<div class="request-message">
+
+Conferencia para jóvenes.
+Tema: "Propósito y Destino"
+</div>
+
+<div class="request-actions">
+
+<button class="accept-btn">
+<i data-lucide="check-circle"></i>
+Aceptar
+</button>
+
+<button class="reject-btn">
+<i data-lucide="x-circle"></i>
+Rechazar
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</main>
+
+<button class="chat-float">
+<i data-lucide="message-circle"></i>
+</button>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>

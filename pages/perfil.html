@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil | SendMe</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="app-body">
+
+    <nav class="app-navbar">
+        <a href="index.html" class="app-logo">
+            <img src="../img/logo.svg" alt="SendMe">
+            <span>SendMe</span>
+        </a>
+
+        <ul class="app-menu">
+            <li><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Inicio</a></li>
+            <li><a href="busqueda.html"><i data-lucide="search"></i> Buscar</a></li>
+            <a href="agenda.html"><i data-lucide="calendar-days"></i> Mi Agenda</a>
+            <a href="solicitudes.html"><i data-lucide="mail"></i> Solicitudes</a>
+        </ul>
+
+        <div class="app-actions">
+    <a href="chat.html" class="icon-link">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <a href="notificaciones.html" class="icon-link">
+        <i data-lucide="bell"></i>
+    </a>
+
+    <a href="perfil.html" class="profile-mini">
+        <span>N</span>
+    </a>
+</div>
+    </nav>
+
+    <main class="profile-page">
+
+        <section class="profile-hero">
+            <div class="profile-cover"></div>
+
+            <div class="profile-main-card">
+                <div class="profile-avatar">JM</div>
+
+                <div class="profile-info-main">
+                    <span class="verified-profile">
+                        <i data-lucide="badge-check"></i>
+                        Perfil verificado
+                    </span>
+
+                    <h1>Pastor Juan Martínez</h1>
+                    <p>Predicador · Evangelismo · Familia · Juventud</p>
+
+                    <div class="profile-meta">
+                        <span><i data-lucide="map-pin"></i> Distrito Central</span>
+                        <span><i data-lucide="star"></i> 4.9 / 5.0</span>
+                        <span><i data-lucide="users"></i> 45 iglesias servidas</span>
+                    </div>
+                </div>
+
+                <button class="request-btn">
+                    <i data-lucide="send"></i>
+                    Enviar solicitud
+                </button>
+            </div>
+        </section>
+
+        <section class="profile-layout">
+
+            <div class="profile-left">
+
+                <div class="panel-card">
+                    <h2>Sobre el ministerio</h2>
+                    <p class="profile-text">
+                        Predicador con experiencia en campañas evangelísticas, programas juveniles
+                        y temas familiares. Enfocado en llevar mensajes bíblicos claros, actuales
+                        y orientados al crecimiento espiritual de la iglesia.
+                    </p>
+                </div>
+
+                <div class="panel-card">
+                    <h2>Especialidades</h2>
+
+                    <div class="chips big">
+                        <span>Evangelismo</span>
+                        <span>Familia</span>
+                        <span>Juventud</span>
+                        <span>Mayordomía</span>
+                        <span>Conferencias</span>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <h2>Valoraciones recientes</h2>
+
+                    <div class="review">
+                        <div class="avatar small">IB</div>
+                        <div>
+                            <h3>Iglesia Betesda</h3>
+                            <p>Excelente mensaje, muy claro y espiritual. Fue de gran bendición para la iglesia.</p>
+                            <span>★★★★★ 5.0</span>
+                        </div>
+                    </div>
+
+                    <div class="review">
+                        <div class="avatar small">NV</div>
+                        <div>
+                            <h3>Iglesia Nueva Vida</h3>
+                            <p>Muy responsable, puntual y con buena conexión con los jóvenes.</p>
+                            <span>★★★★★ 4.9</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <aside class="profile-right">
+
+                <div class="panel-card">
+                    <h2>Disponibilidad</h2>
+
+                    <div class="availability active">
+                        <span></span>
+                        Disponible para invitaciones
+                    </div>
+
+                    <div class="info-list">
+                        <p><i data-lucide="calendar"></i> Sábados y domingos</p>
+                        <p><i data-lucide="clock"></i> Horario flexible</p>
+                        <p><i data-lucide="map-pin"></i> Santo Domingo y zonas cercanas</p>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <h2>Información</h2>
+
+                    <div class="info-list">
+                        <p><i data-lucide="badge-check"></i> Cuenta verificada</p>
+                        <p><i data-lucide="briefcase"></i> 5 años de experiencia</p>
+                        <p><i data-lucide="message-circle"></i> Responde rápido</p>
+                    </div>
+                </div>
+
+                <div class="panel-card">
+                    <h2>Acciones</h2>
+
+                    <button class="side-action">
+                        <i data-lucide="send"></i>
+                        Enviar solicitud
+                    </button>
+
+                    <button class="side-action">
+                        <i data-lucide="message-circle"></i>
+                        Enviar mensaje
+                    </button>
+
+                    <button class="side-action">
+                        <i data-lucide="heart"></i>
+                        Guardar perfil
+                    </button>
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <button class="chat-float">
+        <i data-lucide="message-circle"></i>
+    </button>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

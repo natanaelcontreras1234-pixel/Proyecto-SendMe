@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración | SendMe</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="app-body">
+
+    <nav class="app-navbar">
+
+        <a href="dashboard.html" class="app-logo">
+            <img src="../img/logo.svg" alt="SendMe">
+            <span>SendMe</span>
+        </a>
+
+        <ul class="app-menu">
+            <li><a href="dashboard.html">Inicio</a></li>
+            <li><a href="busqueda.html">Buscar</a></li>
+            <li><a href="agenda.html">Mi Agenda</a></li>
+            <li><a href="solicitudes.html">Solicitudes</a></li>
+        </ul>
+
+        <div class="app-actions">
+
+            <a href="chat.html" class="icon-link">
+                <i data-lucide="message-circle"></i>
+            </a>
+
+            <a href="notificaciones.html" class="icon-link">
+                <i data-lucide="bell"></i>
+            </a>
+
+            <a href="perfil.html" class="profile-mini" title="Mi perfil">
+                <span>N</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+    <main class="settings-page">
+
+        <div class="settings-header">
+            <h1>Configuración</h1>
+            <p>Administra tu cuenta y preferencias.</p>
+        </div>
+
+        <div class="settings-grid">
+
+            <div class="settings-card">
+
+                <h2>Información Personal</h2>
+
+                <input type="text" placeholder="Nombre completo">
+                <input type="email" placeholder="Correo electrónico">
+                <input type="text" placeholder="Teléfono">
+                <input type="text" placeholder="Ubicación">
+
+                <button class="save-btn">
+                    Guardar cambios
+                </button>
+
+            </div>
+
+            <div class="settings-card">
+
+                <h2>Seguridad</h2>
+
+                <input type="password" placeholder="Contraseña actual">
+                <input type="password" placeholder="Nueva contraseña">
+                <input type="password" placeholder="Confirmar contraseña">
+
+                <button class="save-btn">
+                    Actualizar contraseña
+                </button>
+
+            </div>
+
+            <div class="settings-card">
+
+                <h2>Notificaciones</h2>
+
+                <label>
+                    <input type="checkbox" checked>
+                    Recibir solicitudes
+                </label>
+
+                <label>
+                    <input type="checkbox" checked>
+                    Recibir mensajes
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Notificaciones por correo
+                </label>
+
+            </div>
+
+            <div class="settings-card danger">
+
+                <h2>Cerrar Sesión</h2>
+
+                <p>Salir de tu cuenta actual.</p>
+
+                <a href="login.html" class="logout-btn">
+                    Cerrar sesión
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

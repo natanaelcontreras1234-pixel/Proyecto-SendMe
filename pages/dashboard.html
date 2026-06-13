@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | SendMe</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="app-body">
+
+    <nav class="app-navbar">    
+        <a href="index.html" class="app-logo">
+            <img src="../img/logo.svg" alt="SendMe">
+            <span>SendMe</span>
+        </a>
+
+        <ul class="app-menu">
+            <li><a class="active" href="dashboard.html"><i data-lucide="layout-dashboard"></i> Inicio</a></li>
+            <li><a href="busqueda.html"><i data-lucide="search"></i> Buscar</a></li>
+            <li><a href="agenda.html"><i data-lucide="calendar-days"></i> Mi Agenda</a></li>
+            <li><a href="solicitudes.html"><i data-lucide="mail"></i> Solicitudes</a></li>
+        </ul>
+
+        <div class="app-actions">
+    <a href="chat.html" class="icon-link">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <a href="notificaciones.html" class="icon-link">
+        <i data-lucide="bell"></i>
+    </a>
+
+    <a href="perfil.html" class="profile-mini">
+        <span>N</span>
+    </a>
+</div>
+    </nav>
+
+    <main class="dashboard-page">
+
+        <section class="dashboard-header">
+            <div>
+                <span class="eyebrow">Panel principal</span>
+                <h1>Bienvenido, Natanael</h1>
+                <p>Gestiona tus solicitudes, eventos y disponibilidad desde un solo lugar.</p>
+            </div>
+
+            <a href="busqueda.html" class="header-action">
+                <i data-lucide="search"></i>
+                Buscar ministerios
+            </a>
+        </section>
+
+        <section class="dashboard-grid">
+
+            <div class="metric-card">
+                <div class="metric-icon blue">
+                    <i data-lucide="mail"></i>
+                </div>
+                <div>
+                    <h2>12</h2>
+                    <p>Solicitudes recibidas</p>
+                    <small>+3 esta semana</small>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon green">
+                    <i data-lucide="calendar-check"></i>
+                </div>
+                <div>
+                    <h2>8</h2>
+                    <p>Eventos confirmados</p>
+                    <small>Próximo: 14 Jun</small>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon yellow">
+                    <i data-lucide="star"></i>
+                </div>
+                <div>
+                    <h2>4.9</h2>
+                    <p>Valoración promedio</p>
+                    <small>Basado en 32 reseñas</small>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon purple">
+                    <i data-lucide="users"></i>
+                </div>
+                <div>
+                    <h2>45</h2>
+                    <p>Iglesias servidas</p>
+                    <small>Historial activo</small>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="dashboard-layout">
+
+            <div class="dashboard-main">
+
+                <div class="tabs">
+                    <button class="active">Próximos eventos</button>
+                    <button>Solicitudes</button>
+                    <button>Valoraciones</button>
+                </div>
+
+                <div class="panel-card">
+                    <div class="panel-title">
+                        <h2>Próximos eventos</h2>
+                        <a href="agenda.html">Ver todos</a>
+                    </div>
+
+                    <div class="event-row">
+                        <div class="event-date">
+                            <strong>14</strong>
+                            <span>JUN</span>
+                        </div>
+
+                        <div class="event-info">
+                            <h3>Servicio Dominical</h3>
+                            <p>Iglesia Betesda · Santo Domingo Este</p>
+                        </div>
+
+                        <span class="status confirmed">Confirmado</span>
+                    </div>
+
+                    <div class="event-row">
+                        <div class="event-date">
+                            <strong>19</strong>
+                            <span>JUN</span>
+                        </div>
+
+                        <div class="event-info">
+                            <h3>Conferencia Juvenil</h3>
+                            <p>Iglesia Nueva Vida · Distrito Norte</p>
+                        </div>
+
+                        <span class="status confirmed">Confirmado</span>
+                    </div>
+
+                    <div class="event-row">
+                        <div class="event-date">
+                            <strong>24</strong>
+                            <span>JUN</span>
+                        </div>
+
+                        <div class="event-info">
+                            <h3>Vigilia de Oración</h3>
+                            <p>Iglesia El Buen Pastor · Zona Oriental</p>
+                        </div>
+
+                        <span class="status pending">Pendiente</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <aside class="dashboard-sidebar">
+
+                <div class="panel-card">
+                    <div class="panel-title">
+                        <h2>Disponibilidad</h2>
+                    </div>
+
+                    <div class="availability active">
+                        <span></span>
+                        Disponible para invitaciones
+                    </div>
+
+                    <a href="agenda.html" class="side-action">
+                        <i data-lucide="calendar-plus"></i>
+                        Actualizar agenda
+                    </a>
+
+                    <button class="side-action">
+                        <i data-lucide="clock"></i>
+                        Marcar ocupado
+                    </button>
+                </div>
+
+                <div class="panel-card">
+                    <div class="panel-title">
+                        <h2>Perfil público</h2>
+                    </div>
+
+                    <div class="profile-card-mini">
+                        <div class="avatar">N</div>
+                        <div>
+                            <h3>Natanael Contreras</h3>
+                            <p>Ministerio / Predicador</p>
+                        </div>
+                    </div>
+
+                    <a href="perfil.html" class="side-action">
+                        <i data-lucide="user-pen"></i>
+                        Editar perfil
+                    </a>
+                    <a href="configuracion.html" class="side-action"> Configuración
+   
+                    </a>
+                    
+
+                    <button class="side-action">
+                        <i data-lucide="badge-check"></i>
+                        Verificar cuenta
+                    </button>
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <a href="chat.html" class="chat-float">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

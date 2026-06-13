@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat | SendMe</title>
+
+<link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="app-body">
+
+    <nav class="app-navbar">
+        <a href="index.html" class="app-logo">
+            <img src="../img/logo.svg">
+            <span>SendMe</span>
+        </a>
+
+        <ul class="app-menu">
+            <li><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Inicio</a></li>
+            <li><a href="busqueda.html"><i data-lucide="search"></i> Buscar</a></li>
+            <a href="agenda.html"><i data-lucide="calendar-days"></i> Mi Agenda</a>         
+            <li><a href="solicitudes.html"><i data-lucide="mail"></i> Solicitudes</a></li>
+        </ul>
+
+        <div class="app-actions">
+    <a href="chat.html" class="icon-link">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <a href="notificaciones.html" class="icon-link">
+        <i data-lucide="bell"></i>
+    </a>
+
+    <a href="perfil.html" class="profile-mini">
+        <span>N</span>
+    </a>
+</div>
+    </nav>
+
+    <main class="chat-page">
+
+        <aside class="chat-sidebar">
+            <div class="chat-search">
+                <i data-lucide="search"></i>
+                <input type="text" placeholder="Buscar conversaciones...">
+            </div>
+
+            <div class="conversation active">
+                <div class="avatar small">IB</div>
+                <div>
+                    <h3>Iglesia Betesda</h3>
+                    <p>¿Confirmas tu disponibilidad?</p>
+                </div>
+                <span>10:30</span>
+            </div>
+
+            <div class="conversation">
+                <div class="avatar small">JM</div>
+                <div>
+                    <h3>Pastor Juan Martínez</h3>
+                    <p>Gracias por tu respuesta.</p>
+                </div>
+                <span>Ayer</span>
+            </div>
+
+            <div class="conversation">
+                <div class="avatar small">NV</div>
+                <div>
+                    <h3>Iglesia Nueva Vida</h3>
+                    <p>Te enviamos los detalles.</p>
+                </div>
+                <span>Lunes</span>
+            </div>
+        </aside>
+
+        <section class="chat-main">
+
+            <div class="chat-header">
+                <div class="chat-user">
+                    <div class="avatar small">IB</div>
+                    <div>
+                        <h2>Iglesia Betesda</h2>
+                        <p>En línea</p>
+                    </div>
+                </div>
+
+                <div class="chat-tools">
+                    <button><i data-lucide="phone"></i></button>
+                    <button><i data-lucide="video"></i></button>
+                    <button><i data-lucide="more-horizontal"></i></button>
+                </div>
+            </div>
+
+            <div class="chat-messages">
+
+                <div class="message received">
+                    <p>Hola Natanael, bendiciones. Queremos invitarte a un servicio especial este domingo.</p>
+                    <span>10:15 AM</span>
+                </div>
+
+                <div class="message sent">
+                    <p>Hola, bendiciones. Claro, pueden enviarme más detalles del evento.</p>
+                    <span>10:18 AM</span>
+                </div>
+
+                <div class="message received">
+                    <p>Será en Iglesia Betesda, a las 10:00 AM. El tema sería sobre familia y propósito.</p>
+                    <span>10:22 AM</span>
+                </div>
+
+                <div class="message sent">
+                    <p>Perfecto, estoy disponible. Pueden confirmar la solicitud.</p>
+                    <span>10:25 AM</span>
+                </div>
+
+            </div>
+
+            <form class="chat-input-area">
+                <button type="button"><i data-lucide="paperclip"></i></button>
+                <input type="text" placeholder="Escribe un mensaje...">
+                <button type="submit" class="send-message">
+                    <i data-lucide="send"></i>
+                </button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

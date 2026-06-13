@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar | SendMe</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="app-body">
+
+    <nav class="app-navbar">
+        <a href="index.html" class="app-logo">
+            <img src="../img/logo.svg" alt="SendMe">
+            <span>SendMe</span>
+        </a>
+
+        <ul class="app-menu">
+            <li><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Inicio</a></li>
+            <li><a class="active" href="busqueda.html"><i data-lucide="search"></i> Buscar</a></li>
+           <a href="agenda.html"><i data-lucide="calendar-days"></i> Mi Agenda</a>
+            <a href="solicitudes.html"><i data-lucide="mail"></i> Solicitudes</a>        </ul>
+
+       <div class="app-actions">
+    <a href="chat.html" class="icon-link">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <a href="notificaciones.html" class="icon-link">
+        <i data-lucide="bell"></i>
+    </a>
+
+    <a href="perfil.html" class="profile-mini">
+        <span>N</span>
+    </a>
+</div>
+    </nav>
+
+    <main class="search-page">
+
+        <section class="search-hero">
+            <span class="eyebrow search-badge">
+                <i data-lucide="search"></i>
+                Encuentra el ministerio perfecto
+            </span>
+
+            <h1>Busca <span>Ministerios</span></h1>
+
+            <p>
+                Descubre predicadores, artistas y ministerios verificados cerca de ti.
+            </p>
+
+            <div class="search-box">
+                <div class="search-input">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Buscar por nombre, especialidad o ubicación...">
+                </div>
+
+                <button>
+                    <i data-lucide="sliders-horizontal"></i>
+                    Filtros
+                </button>
+            </div>
+        </section>
+
+        <section class="results-section">
+
+            <div class="section-title">
+                <h2>6 resultados</h2>
+                <a >Ordenar por valoración</a>            
+            </div>
+
+            <div class="ministerios-grid">
+
+                <article class="ministerio-card">
+                    <div class="ministerio-img img-1">
+                        <span class="verified">
+                            <i data-lucide="badge-check"></i>
+                            Verificado
+                        </span>
+                    </div>
+
+                    <div class="ministerio-info">
+                        <h3>Pastor Juan Martínez</h3>
+                        <span class="tag">Predicador</span>
+                        <p><i data-lucide="map-pin"></i> Distrito Central</p>
+
+                        <div class="rating">
+                            <span>★★★★★</span>
+                            <b>4.9</b>
+                            <small>(45 reseñas)</small>
+                        </div>
+
+                        <div class="chips">
+                            <span>Evangelismo</span>
+                            <span>Familia</span>
+                            <span>Juventud</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="ministerio-card">
+                    <div class="ministerio-img img-2">
+                        <span class="verified">
+                            <i data-lucide="badge-check"></i>
+                            Verificado
+                        </span>
+                    </div>
+
+                    <div class="ministerio-info">
+                        <h3>Banda Adoración Viva</h3>
+                        <span class="tag">Grupo Musical</span>
+                        <p><i data-lucide="map-pin"></i> Zona Norte</p>
+
+                        <div class="rating">
+                            <span>★★★★★</span>
+                            <b>5.0</b>
+                            <small>(38 reseñas)</small>
+                        </div>
+
+                        <div class="chips">
+                            <span>Alabanza</span>
+                            <span>Adoración</span>
+                            <span>Eventos</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="ministerio-card">
+                    <div class="ministerio-img img-3">
+                        <span class="verified">
+                            <i data-lucide="badge-check"></i>
+                            Verificado
+                        </span>
+                    </div>
+
+                    <div class="ministerio-info">
+                        <h3>María Rodríguez</h3>
+                        <span class="tag">Líder de Alabanza</span>
+                        <p><i data-lucide="map-pin"></i> Asociación Sur</p>
+
+                        <div class="rating">
+                            <span>★★★★☆</span>
+                            <b>4.8</b>
+                            <small>(52 reseñas)</small>
+                        </div>
+
+                        <div class="chips">
+                            <span>Alabanza</span>
+                            <span>Canto</span>
+                            <span>Jóvenes</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <button class="chat-float">
+        <i data-lucide="message-circle"></i>
+    </button>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>

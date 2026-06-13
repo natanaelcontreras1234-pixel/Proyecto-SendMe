@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Agenda | SendMe</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="app-body">
+
+<nav class="app-navbar">
+
+    <a href="index.html" class="app-logo">
+        <img src="../img/logo.svg" alt="SendMe">
+        <span>SendMe</span>
+    </a>
+
+    <ul class="app-menu">
+        <li><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Inicio</a></li>
+        <li><a href="busqueda.html"><i data-lucide="search"></i> Buscar</a></li>
+        <li><a class="active" href="agenda.html"><i data-lucide="calendar-days"></i> Mi Agenda</a></li>
+        <li><a href="solicitudes.html"><i data-lucide="mail"></i> Solicitudes</a></li>
+    </ul>
+
+   <div class="app-actions">
+    <a href="chat.html" class="icon-link">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <a href="notificaciones.html" class="icon-link">
+        <i data-lucide="bell"></i>
+    </a>
+
+    <a href="perfil.html" class="profile-mini">
+        <span>N</span>
+    </a>
+</div>
+
+</nav>
+
+<main class="agenda-page">
+
+    <div class="agenda-header">
+
+        <div>
+            <h1>Mi Agenda</h1>
+            <p>Gestiona tus eventos, disponibilidad y compromisos.</p>
+        </div>
+
+        <button class="btn-primary">
+            <i data-lucide="plus"></i>
+            Nuevo Evento
+        </button>
+
+    </div>
+
+    <div class="agenda-grid">
+
+        <section class="events-panel">
+
+            <h2>Próximos Eventos</h2>
+
+            <div class="event-card">
+
+                <div class="event-date">
+                    <span>14</span>
+                    <small>JUN</small>
+                </div>
+
+                <div class="event-info">
+                    <h3>Servicio Dominical</h3>
+                    <p>Iglesia Betesda - Santo Domingo Este</p>
+                </div>
+
+                <span class="event-status confirmed">
+                    Confirmado
+                </span>
+
+            </div>
+
+            <div class="event-card">
+
+                <div class="event-date">
+                    <span>20</span>
+                    <small>JUN</small>
+                </div>
+
+                <div class="event-info">
+                    <h3>Campamento Juvenil</h3>
+                    <p>Asociación Central</p>
+                </div>
+
+                <span class="event-status pending">
+                    Pendiente
+                </span>
+
+            </div>
+
+            <div class="event-card">
+
+                <div class="event-date">
+                    <span>28</span>
+                    <small>JUN</small>
+                </div>
+
+                <div class="event-info">
+                    <h3>Semana Evangelística</h3>
+                    <p>Iglesia Nueva Vida</p>
+                </div>
+
+                <span class="event-status confirmed">
+                    Confirmado
+                </span>
+
+            </div>
+
+        </section>
+
+        <aside class="calendar-panel">
+
+            <h2>Disponibilidad</h2>
+
+            <div class="availability-card">
+
+                <div class="availability-status">
+                    🟢 Disponible para invitaciones
+                </div>
+
+                <button>
+                    Actualizar agenda
+                </button>
+
+                <button>
+                    Ver calendario completo
+                </button>
+
+            </div>
+
+            <div class="calendar-box">
+
+                <h3>Junio 2026</h3>
+
+                <div class="calendar-days">
+
+                    <span>D</span>
+                    <span>L</span>
+                    <span>M</span>
+                    <span>M</span>
+                    <span>J</span>
+                    <span>V</span>
+                    <span>S</span>
+
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <span>6</span>
+                    <span>7</span>
+
+                    <span>8</span>
+                    <span>9</span>
+                    <span>10</span>
+                    <span class="active-day">11</span>
+                    <span>12</span>
+                    <span>13</span>
+                    <span>14</span>
+
+                    <span>15</span>
+                    <span>16</span>
+                    <span>17</span>
+                    <span>18</span>
+                    <span>19</span>
+                    <span>20</span>
+                    <span>21</span>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>

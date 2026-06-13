@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notificaciones | SendMe</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="app-body">
+
+    <nav class="app-navbar">
+        <a href="index.html" class="app-logo">
+            <img src="../img/logo.svg" alt="SendMe">
+            <span>SendMe</span>
+        </a>
+
+        <ul class="app-menu">
+            <li><a href="dashboard.html"><i data-lucide="layout-dashboard"></i> Inicio</a></li>
+            <li><a href="busqueda.html"><i data-lucide="search"></i> Buscar</a></li>
+            <li><a href="agenda.html"><i data-lucide="calendar-days"></i> Mi Agenda</a></li>
+            <li><a href="solicitudes.html"><i data-lucide="mail"></i> Solicitudes</a></li>
+        </ul>
+
+        <div class="app-actions">
+            <a href="chat.html" class="icon-link"><i data-lucide="message-circle"></i></a>
+            <a href="notificaciones.html" class="icon-link active-notification"><i data-lucide="bell"></i></a>
+            <a href="perfil.html" class="profile-mini"><span>N</span></a>
+        </div>
+    </nav>
+
+    <main class="notifications-page">
+
+        <div class="notifications-header">
+            <div>
+                <span class="eyebrow">Centro de actividad</span>
+                <h1>Notificaciones</h1>
+                <p>Revisa solicitudes, eventos próximos y mensajes importantes.</p>
+            </div>
+
+            <button class="mark-read-btn">
+                <i data-lucide="check-check"></i>
+                Marcar todo como leído
+            </button>
+        </div>
+
+        <section class="notifications-list">
+
+            <div class="notification-card unread">
+                <div class="notification-icon green">
+                    <i data-lucide="mail-plus"></i>
+                </div>
+
+                <div class="notification-content">
+                    <h3>Nueva solicitud recibida</h3>
+                    <p>Iglesia Betesda quiere invitarte a un servicio especial este domingo.</p>
+                    <span>Hace 5 minutos</span>
+                </div>
+
+                <a href="solicitudes.html">Ver</a>
+            </div>
+
+            <div class="notification-card unread">
+                <div class="notification-icon blue">
+                    <i data-lucide="message-circle"></i>
+                </div>
+
+                <div class="notification-content">
+                    <h3>Nuevo mensaje</h3>
+                    <p>Iglesia Nueva Vida te envió detalles sobre la conferencia juvenil.</p>
+                    <span>Hace 20 minutos</span>
+                </div>
+
+                <a href="chat.html">Abrir</a>
+            </div>
+
+            <div class="notification-card">
+                <div class="notification-icon yellow">
+                    <i data-lucide="calendar-clock"></i>
+                </div>
+
+                <div class="notification-content">
+                    <h3>Evento próximo</h3>
+                    <p>Tienes un evento confirmado el 14 de junio a las 10:00 AM.</p>
+                    <span>Ayer</span>
+                </div>
+
+                <a href="agenda.html">Agenda</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
